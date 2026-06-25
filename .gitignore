@@ -1,0 +1,28 @@
+# 编译目录
+build/
+cmake-build-*/
+
+# 编译产物
+lib/
+bin/
+*.o
+*.so
+*.a
+*.out
+
+# 日志、临时文件
+*.log
+*.tmp
+*.csv
+
+# IDE 缓存
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# 数据集、词袋大文件（你数据集外置，这里兜底）
+datasets/
+vocabulary/*.bin
+vocabulary/*.txt

@@ -26,3 +26,6 @@ bin/
 datasets/
 vocabulary/*.bin
 vocabulary/*.txt
+#输出
+results/
+

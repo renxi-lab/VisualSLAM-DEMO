@@ -87,6 +87,8 @@ protected:
     void createMapPoints();     // 从当前帧深度图创建新地图点
     void matchMapPoints();      // 当前帧特征与已有地图点匹配
     void localBA();             // 局部 Bundle Adjustment
+    map<unsigned long, Vector2d> map_point_matches_; // 地图点id → 当前帧像素（matchMapPoints填充 → BA用）
+    int local_ba_window_size_;                    // Local BA 窗口大小
 };
 }
 
